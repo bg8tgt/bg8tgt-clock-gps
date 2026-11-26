@@ -1,0 +1,61 @@
+{
+  "name": "bg8tgt-clock-gps",
+  "version": "1.0.0",
+  "description": "BG8TGT-Clock-GPS",
+  "board": "ESP32 board",
+  "dependencies": {
+    "@aily-project/board-esp32": "^3.3.10",
+    "@aily-project/lib-core-io": "1.0.0",
+    "@aily-project/lib-core-logic": "0.0.1",
+    "@aily-project/lib-core-loop": "0.0.1",
+    "@aily-project/lib-core-math": "0.0.1",
+    "@aily-project/lib-core-serial": "0.0.1",
+    "@aily-project/lib-core-text": "1.0.0",
+    "@aily-project/lib-core-time": "0.0.1",
+    "@aily-project/lib-core-variables": "1.0.1",
+    "@aily-project/lib-ntpclient": "3.2.1",
+    "@aily-project/lib-tft-espi": "2.5.54"
+  },
+  "nickname": "BG8TGT-Clock-GPS",
+  "coderBoardTemplateDependencies": {
+    "schemaVersion": 1,
+    "boardPackageName": "@aily-project/board-esp32",
+    "dependencies": {
+      "@aily-project/lib-core-io": "1.0.0",
+      "@aily-project/lib-core-logic": "0.0.1",
+      "@aily-project/lib-core-loop": "0.0.1",
+      "@aily-project/lib-core-math": "0.0.1",
+      "@aily-project/lib-core-text": "1.0.0",
+      "@aily-project/lib-core-serial": "0.0.1",
+      "@aily-project/lib-core-time": "0.0.1",
+      "@aily-project/lib-core-variables": "1.0.1"
+    }
+  },
+  "projectConfig": {
+    "PartitionScheme": "no_fs",
+    "UploadSpeed": "115200"
+  },
+  "type": "coder",
+  "entry": "src/main.cpp",
+  "devmode": "arduino",
+  "framework": "arduino",
+  "sourceRoots": [
+    "src",
+    "libraries"
+  ],
+  "boardDependencies": {
+    "@aily-project/board-esp32": "^3.3.10"
+  },
+  "codeHash": "07265205814b72af0bdf34b47bea585cf4235ae72ad753370f8e6c051be0da1c",
+  "buildInfo": {
+    "lastBuildTime": "2026-11-26T15:13:31.895Z",
+    "lastBuildCode": "07265205814b72af0bdf34b47bea585cf4235ae72ad753370f8e6c051be0da1c",
+    "lastBuildStatus": "success",
+    "lastBuildDuration": 232.44
+  },
+  "doc_url": "BG8TGT-Clock-GPS",
+  "keywords": [
+    "BG8TGT-Clock-GPS"
+  ],
+  "cloudId": 1940
+}
